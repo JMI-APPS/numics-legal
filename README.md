@@ -6,5 +6,5 @@ Hosted via GitHub Pages.
 
 ## Live URLs
 
-- Support: TBD
-- Privacy: TBD
+- Support: https://jmi-apps.github.io/numics-legal/
+- Privacy: https://jmi-apps.github.io/numics-legal/privacy.html
